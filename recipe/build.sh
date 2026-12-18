@@ -12,7 +12,7 @@ fi
 
 if [[ ${target_platform} == osx-* ]]; then
     # See https://github.com/libusb/hidapi/issues/377 for context
-    sed -i.bak 's/kIOMainPortDefault/0/' ../src/extract_gpuinfo_apple.m
+    sed -i.bak 's/kIOMainPortDefault/0/' ../src/extract_gpuinfo_apple*
 fi
 
 cmake ${CMAKE_ARGS} \
