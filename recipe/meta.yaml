@@ -1,4 +1,4 @@
-{% set version = "4.0.0" %}
+{% set version = "4.1.0" %}
 
 package:
   name: nvtop
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/Syllo/nvtop/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 768d0f8f0d60c01cff8bdc78d5913f3be2e0fb0ecaa65aab7386307d8def3bff
+  sha256: 22e935192aefc14bac6ddd7ab618fa0a91e99bb7d87071a55983d417cf977a14
   patches:
     - 0001-intel-include-common-h-for-reallocarray-fallback.patch
 
